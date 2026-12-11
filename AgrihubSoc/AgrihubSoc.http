@@ -1,0 +1,6 @@
+@AgrihubSoc_HostAddress = http://localhost:5028
+
+GET {{AgrihubSoc_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
